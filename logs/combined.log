@@ -1,0 +1,10 @@
+{"level":"info","message":"WebSocket server running on http://0.0.0.0:3000","service":"websocket-server","timestamp":"2025-10-27T07:54:11.604Z"}
+{"level":"info","message":"Environment: development","service":"websocket-server","timestamp":"2025-10-27T07:54:11.608Z"}
+{"level":"info","message":"Redis Client Connected","service":"websocket-server","timestamp":"2025-10-27T07:54:11.616Z"}
+{"level":"info","message":{"request":{"id":"81d97e97-ee12-4cb6-b8dc-840838430a48","ip":"192.168.50.178","method":"GET","url":"/","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}},"service":"websocket-server","timestamp":"2025-10-27T07:54:41.969Z"}
+{"level":"info","message":{"response":{"id":"81d97e97-ee12-4cb6-b8dc-840838430a48","responseTime":"5ms","statusCode":404}},"service":"websocket-server","timestamp":"2025-10-27T07:54:41.972Z"}
+{"level":"info","message":"WebSocket server running on http://0.0.0.0:3000","service":"websocket-server","timestamp":"2025-10-27T07:57:31.072Z"}
+{"level":"info","message":"Environment: development","service":"websocket-server","timestamp":"2025-10-27T07:57:31.076Z"}
+{"level":"info","message":"Redis Client Connected","service":"websocket-server","timestamp":"2025-10-27T07:57:31.084Z"}
+{"level":"info","message":{"request":{"id":"dee8af05-5c95-497e-82f8-216a3504b7ad","ip":"192.168.50.178","method":"GET","url":"/health","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}},"service":"websocket-server","timestamp":"2025-10-27T07:59:01.618Z"}
+{"level":"info","message":{"response":{"id":"dee8af05-5c95-497e-82f8-216a3504b7ad","responseTime":"6ms","statusCode":200}},"service":"websocket-server","timestamp":"2025-10-27T07:59:01.623Z"}
